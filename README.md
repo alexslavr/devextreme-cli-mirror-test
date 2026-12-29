@@ -17,3 +17,4 @@ Familiarize yourself with the [DevExtreme License](https://js.devexpress.com/Lic
 ## Support & Feedback ##
 
 If you want to report a bug, request a feature, or ask a question, contact us at the [DevExpress Support Center](https://www.devexpress.com/Support/Center).
+Mirror test: incremental export.
